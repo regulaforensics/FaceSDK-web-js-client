@@ -7,6 +7,7 @@ import { PersonApi } from './person-api';
 import { SearchApi } from './search-api';
 import { Liveness20Api } from './liveness20-api';
 import { HealthcheckApi } from './healthcheck-api';
+import { AuthorizationApi } from './authorization-api';
 
 export class FaceSdk {
     matchApi: MatchApi;
@@ -15,6 +16,7 @@ export class FaceSdk {
     searchApi: SearchApi;
     livenessApi: Liveness20Api;
     healthcheckApi: HealthcheckApi;
+    authorizationApi: AuthorizationApi;
 
     constructor(
         configuration?: Configuration,
@@ -27,5 +29,6 @@ export class FaceSdk {
         this.searchApi = new SearchApi(configuration, basePath, axios);
         this.livenessApi = new Liveness20Api(configuration, basePath, axios);
         this.healthcheckApi = new HealthcheckApi(configuration, basePath, axios);
+        this.authorizationApi = new AuthorizationApi(configuration, basePath, axios);
     }
 }

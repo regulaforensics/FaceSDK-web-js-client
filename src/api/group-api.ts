@@ -21,6 +21,8 @@ import type { GroupPage } from '../models';
 // @ts-ignore
 import type { GroupToCreate } from '../models';
 // @ts-ignore
+import type { LoginError } from '../models';
+// @ts-ignore
 import type { OperationLog } from '../models';
 // @ts-ignore
 import type { PersonsPage } from '../models';

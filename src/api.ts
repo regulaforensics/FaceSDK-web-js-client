@@ -7,6 +7,7 @@
 
 
 
+export * from './api/authorization-api';
 export * from './api/group-api';
 export * from './api/healthcheck-api';
 export * from './api/liveness20-api';

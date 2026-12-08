@@ -23,6 +23,8 @@ import type { GroupPage } from '../models';
 // @ts-ignore
 import type { ImagePage } from '../models';
 // @ts-ignore
+import type { LoginError } from '../models';
+// @ts-ignore
 import type { OperationLog } from '../models';
 // @ts-ignore
 import type { Person } from '../models';

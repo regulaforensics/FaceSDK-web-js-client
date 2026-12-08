@@ -19,6 +19,8 @@ import type { DetectRequest } from '../models';
 // @ts-ignore
 import type { DetectResponse } from '../models';
 // @ts-ignore
+import type { LoginError } from '../models';
+// @ts-ignore
 import type { MatchAndSearchRequest } from '../models';
 // @ts-ignore
 import type { MatchAndSearchResponse } from '../models';

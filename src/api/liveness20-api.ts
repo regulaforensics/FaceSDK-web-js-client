@@ -15,6 +15,8 @@ import { DUMMY_BASE_URL, assertParamExists, setApiKeyToObject, setBasicAuthToObj
 // @ts-ignore
 import { BASE_PATH, COLLECTION_FORMATS, type RequestArgs, BaseAPI, RequiredError, operationServerMap } from '../base';
 // @ts-ignore
+import type { LoginError } from '../models';
+// @ts-ignore
 import type { TransactionInfo } from '../models';
 /**
  * Liveness20Api - axios parameter creator

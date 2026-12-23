@@ -7,7 +7,15 @@ const fs = require('fs');
     const face1 = fs.readFileSync('../face1.jpg').buffer;
     const face2 = fs.readFileSync('../face2.jpg').buffer;
 
-    const sdk = new FaceSdk({ basePath: apiBasePath });
+    const sdk = new FaceSdk({
+        basePath: apiBasePath,
+        // set headers
+        // baseOptions: {
+        //     headers: {
+        //         'Authentication': 'value',
+        //     },
+        // },
+    });
     const testTag = (Math.random() * 1000).toFixed() + '_test';
 
     const matchResponse = await sdk.matchApi.match({
